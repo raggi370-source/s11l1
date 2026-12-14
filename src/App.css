@@ -1,0 +1,34 @@
+.Banner {
+  background-color: rgb(70, 70, 70);
+  display: flex;
+  justify-content: center;
+
+}
+
+.Banner h2 {
+  margin: 10px;
+}
+
+.ricerca {
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  color:black;
+
+}
+
+.card-lavoro {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px;
+}
+
+.lista{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 100vh;
+
+  width:50% ;
+}
